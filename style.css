@@ -1,0 +1,15 @@
+.slider-container {
+  width: 600px;
+  height: 400px;
+  overflow: hidden;
+}
+
+.slider {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slider img {
+  width: 600px;
+  height: 400px;
+}
